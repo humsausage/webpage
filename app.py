@@ -3,7 +3,7 @@ import os
 
 # --- 1. ページ全体の基本設定 ---
 st.set_page_config(
-    page_title="人文社会勉強会",
+    page_title="人文勉強会",
     page_icon="📚",
     layout="wide"  # 画面を広く使う設定
 )
